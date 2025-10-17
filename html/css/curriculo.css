@@ -1,0 +1,60 @@
+/* Configurações globais */
+body {
+    background-color: #000000; /* fundo preto */
+    font-family: 'Orbitron', sans-serif; /* fonte Orbitron */
+}
+
+p {
+    color: #FFFFFF; /* texto branco */
+    margin-left: 10px; /* alinhamento com títulos */
+}
+
+/* Navegação */
+nav {
+    background-color: blue; /* fundo azul */
+}
+
+.navegacao {
+    list-style-type: none; /* remove bullets */
+    padding: 0;
+}
+
+.navegacao a {
+    color: yellow; /* links amarelos */
+    text-decoration: none; /* remove sublinhado */
+}
+
+/* Títulos */
+h1, h2 {
+    color: yellow;
+    margin-left: 10px;
+}
+
+h3 {
+    color: #FFFFFF; /* h3 em branco */
+    margin-left: 10px;
+}
+
+/* Rodapé */
+footer {
+    color: orange;
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* Container de sumário */
+#sumario {
+    color: cyan; /* texto em ciano como exemplo */
+    text-align: justify; /* alinhamento do texto */
+    margin: 15px;
+}
+
+li{
+    color: white;
+}
+th{
+    color: white
+}
+td{
+    color: white
+}

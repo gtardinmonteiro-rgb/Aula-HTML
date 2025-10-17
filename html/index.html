@@ -4,12 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Currículo Astronauta - Spiff</title>
+    <!-- Link CSS e fonte Orbitron -->
+    <link rel="stylesheet" href="css/curriculo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron&display=swap" rel="stylesheet">
 </head>
 <body>
     <!-- Nav: deve ficar antes de todo o resto dentro do <body> -->
     <nav>
         <h2>Menu Estelar</h2>
-        <ul>
+        <ul class="navegacao">
             <li><a href="http://www.puc-rio.br">PUC-Rio</a></li>
             <li><a href="#resumo">Resumo</a></li>
             <li><a href="#habilidades">Habilidades</a></li>
@@ -27,17 +30,19 @@
             <!-- Imagem conforme solicitado -->
             <img src='img/spiff.jpeg' alt='Foto do astronauta Spiff em ação'>
 
-            <p>
-                Profissão: Astronauta Intergalático, Explorador de Mundos Desconhecidos<br>
-                Base Principal: Quarto Secreto, Subúrbio da Terra, Sistema Solar<br>
-                Comunicações (ocasionalmente interceptadas): (55) 21 99999-Spiff<br>
-                Email Secreto: spiff.the.explorer@galaxymail.com (altamente criptografado)
-            </p>
+            <div id="sumario">
+                <p>
+                    Profissão: Astronauta Intergalático, Explorador de Mundos Desconhecidos<br>
+                    Base Principal: Quarto Secreto, Subúrbio da Terra, Sistema Solar<br>
+                    Comunicações (ocasionalmente interceptadas): (55) 21 99999-Spiff<br>
+                    Email Secreto: spiff.the.explorer@galaxymail.com (altamente criptografado)
+                </p>
 
-            <h2>Resumo</h2>
-            <p>
-                Um intrépido e imaginativo astronauta com vasta experiência em exploração espacial solo e em missões críticas a planetas inóspitos. Proficiente em pilotagem de naves espaciais de construção própria, análise de fenômenos alienígenas e resolução criativa de problemas em ambientes extraterrestres. Possui um histórico comprovado de descobertas notáveis e encontros (nem sempre amigáveis) com formas de vida alienígenas diversas.
-            </p>
+                <h2>Resumo</h2>
+                <p>
+                    Um intrépido e imaginativo astronauta com vasta experiência em exploração espacial solo e em missões críticas a planetas inóspitos. Proficiente em pilotagem de naves espaciais de construção própria, análise de fenômenos alienígenas e resolução criativa de problemas em ambientes extraterrestres. Possui um histórico comprovado de descobertas notáveis e encontros (nem sempre amigáveis) com formas de vida alienígenas diversas.
+                </p>
+            </div>
         </section>
 
         <section id="experiencia">
@@ -87,7 +92,7 @@
                 <li>Academia Estelar de Calvin — Diploma em Engenharia Espacial e Aventuras</li>
                 <li>Currículo incluiu estudos avançados em:</li>
 
-                <!-- Lista não numerada dentro do <ol> (conforme instrução: "fora do <li> mas ainda dentro do <ol>") -->
+                <!-- Lista não numerada dentro do <ol> -->
                 <ul>
                     <li>Teoria da Propulsão a Jato de Papelão</li>
                     <li>Linguística Alienígena Intuitiva</li>
@@ -158,3 +163,4 @@
     </footer>
 </body>
 </html>
+

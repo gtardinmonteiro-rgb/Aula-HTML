@@ -1,0 +1,114 @@
+/* Configurações globais */
+body {
+    background-color: #000000; /* fundo preto */
+    font-family: 'Orbitron', sans-serif; /* fonte Orbitron */
+    margin: 0;
+    padding: 0;
+}
+
+p {
+    color: #FFFFFF; /* texto branco */
+    margin-left: 10px; /* alinhamento com títulos */
+}
+
+/* Navegação */
+nav {
+    background-color: #003366; /* azul escuro elegante */
+    padding: 10px;
+}
+
+.navegacao {
+    list-style-type: none; /* remove bullets */
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: 15px;
+}
+
+.navegacao a {
+    color: #FFD700; /* amarelo dourado */
+    text-decoration: none; /* remove sublinhado */
+    font-weight: bold;
+}
+
+.navegacao a:hover {
+    color: #FFFFFF; /* branco no hover */
+}
+
+/* Títulos */
+h1 {
+    color: #FFD700; /* dourado para destaque */
+    margin-left: 10px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #87CEEB; /* azul claro */
+    margin-left: 10px;
+}
+
+h3 {
+    color: #FFFFFF; /* branco para subtítulos */
+    margin-left: 10px;
+}
+
+/* Imagem de perfil */
+img {
+    display: block;
+    margin: 15px auto;
+    width: 150px;   /* largura padrão */
+    height: auto;   /* mantém proporção */
+    border-radius: 50%; /* formato redondo */
+    border: 3px solid #FFD700; /* borda dourada */
+}
+
+/* Listas */
+ul, ol {
+    color: #FFFFFF;
+    margin-left: 30px;
+}
+
+/* Tabela */
+table {
+    width: 90%;
+    margin: 15px auto;
+    border-collapse: collapse;
+    color: #FFFFFF;
+}
+
+table th, table td {
+    border: 1px solid #FFD700;
+    padding: 8px;
+    text-align: left;
+}
+
+table th {
+    background-color: #003366;
+    color: #FFD700;
+}
+
+table tr:nth-child(even) {
+    background-color: #111111;
+}
+
+table tfoot td {
+    background-color: #222222;
+    color: #FFD700;
+    text-align: center;
+}
+
+/* Rodapé */
+footer {
+    color: orange;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background-color: #111111;
+}
+
+/* Container de sumário */
+#sumario {
+    color: cyan;
+    text-align: justify;
+    margin: 15px;
+}

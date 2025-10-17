@@ -1,0 +1,57 @@
+/* map-route.css - estilo para a página de geração de rotas */
+:root{
+  --bg:#f6f8fb;
+  --panel:#ffffff;
+  --muted:#7a88a6;
+  --accent:#3b82f6;
+  --accent-2:#06b6d4;
+  --shadow: 0 6px 18px rgba(36,50,75,0.08);
+  --radius:12px;
+  --max-width:1200px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#10234a}
+.app{max-width:var(--max-width); margin:28px auto; padding:18px;}
+.topbar{display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,#fff,#f8fbff);padding:14px 18px;border-radius:14px;box-shadow:var(--shadow);}
+.logo{font-weight:700;color:var(--accent);font-size:18px}
+.top-actions .btn{margin-left:8px}
+.btn{background:transparent;border:1px solid transparent;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.secondary{background:#eef2ff;border-color:#e6e9fb;color:var(--accent)}
+.btn.ghost{background:transparent;color:var(--muted);border-color:transparent}
+.btn.small{padding:6px 8px;font-size:13px}
+.btn.large{padding:12px 16px}
+.layout{display:flex;gap:18px;margin-top:18px}
+.panel.controls{width:320px;background:var(--panel);padding:18px;border-radius:12px;box-shadow:var(--shadow);}
+.panel.controls h2{margin:0 0 12px 0}
+.field{display:block;margin-bottom:12px}
+.field span{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+.field input[type="text"]{width:100%;padding:10px 12px;border:1px solid #e6e9f2;border-radius:10px}
+.options{display:flex;gap:12px;margin:12px 0}
+.option{display:flex;align-items:center;gap:8px;font-weight:600;color:var(--muted)}
+.range{margin:12px 0}
+.range span{display:block;font-size:13px;color:var(--muted);margin-bottom:6px}
+.range input[type=range]{width:100%}
+.actions{display:flex;gap:10px;margin-top:12px}
+.route-summary{margin-top:18px;padding-top:12px;border-top:1px dashed #eef2f7}
+.route-summary h3{margin:0 0 8px 0}
+.summary-row{display:flex;justify-content:space-between;padding:6px 0;color:var(--muted)}
+.map-area{flex:1;display:flex;flex-direction:column;gap:12px}
+.map-header{display:flex;align-items:center;justify-content:space-between}
+.search{display:flex;align-items:center;gap:8px;background:var(--panel);padding:8px;border-radius:10px;box-shadow:var(--shadow)}
+.search input{border:none;outline:none;padding:6px 8px;background:transparent}
+.icon-btn{background:#e6eefc;border-radius:8px;padding:8px}
+.map-canvas{background:linear-gradient(180deg,#e9f1ff,#fff);height:420px;border-radius:12px;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow)}
+.map-placeholder{color:var(--muted)}
+.directions{background:var(--panel);padding:12px;border-radius:10px;box-shadow:var(--shadow)}
+.directions h4{margin:0 0 8px 0}
+.directions ol{margin:0;padding-left:18px;color:var(--muted)}
+.footer{margin-top:16px;text-align:center;color:var(--muted);font-size:13px}
+
+/* Responsive */
+@media (max-width: 900px){
+  .app{padding:12px}
+  .layout{flex-direction:column}
+  .panel.controls{width:100%}
+  .map-canvas{height:280px}
+}
